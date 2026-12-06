@@ -81,8 +81,8 @@ app/
 ├── layout.tsx, page.tsx, loading.tsx, globals.css, Home.module.css
 └── notes/
     ├── page.tsx, Notes.client.tsx, error.tsx, NotesPage.module.css
-    ├── NoteDetails.client.tsx, NoteDetails.module.css
-    └── [id]/page.tsx, [id]/error.tsx
+    └── [id]/     page.tsx, NoteDetails.client.tsx, NoteDetails.module.css,
+                  error.tsx
 components/   Header, Footer, TanStackProvider, NoteList, NoteForm, Modal,
               Pagination, SearchBox (each in its own folder with a CSS module)
 lib/          api.ts (fetchNotes, fetchNoteById, createNote, deleteNote),
