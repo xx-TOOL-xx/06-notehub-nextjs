@@ -6,7 +6,7 @@ pages, renders the notes list and the note details on the server and keeps the
 interactive parts (search, pagination, creating and deleting notes) on the
 client.
 
-Live demo: VERCEL_URL
+Live demo: https://06-notehub-nextjs-olive-three.vercel.app
 
 ## Stack
 
